@@ -1,0 +1,26 @@
+erDiagram AccountsModel
+
+notation crowfoot
+
+entity Category {
+  Id int key
+  Name string required
+}
+
+entity Card {
+  Id int key
+  Name string required
+  Bank string required
+}
+
+entity Entry {
+  Id int key
+  Date DateTime required
+  Amount float required
+  Remarks string
+  CategoryId int
+  CardId int
+}
+
+Category ||--o{ Entry : "categorizes"
+Card ||--o{ Entry : "paid by"

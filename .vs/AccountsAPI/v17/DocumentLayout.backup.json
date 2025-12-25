@@ -1,0 +1,324 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|c:\\users\\adhil\\source\\repos\\accountsapi\\controllers\\entrycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|solutionrelative:controllers\\entrycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|c:\\users\\adhil\\source\\repos\\accountsapi\\models\\entryrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|solutionrelative:models\\entryrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|c:\\users\\adhil\\source\\repos\\accountsapi\\models\\dto\\entrydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|solutionrelative:models\\dto\\entrydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|c:\\users\\adhil\\source\\repos\\accountsapi\\models\\dao\\entry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|solutionrelative:models\\dao\\entry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|c:\\users\\adhil\\source\\repos\\accountsapi\\models\\cardrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|solutionrelative:models\\cardrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|c:\\users\\adhil\\source\\repos\\accountsapi\\controllers\\cardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|solutionrelative:controllers\\cardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Migrations\\20251225120710_init_tables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20251225120710_init_tables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Migrations\\20251225120643_fix_FK.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20251225120643_fix_FK.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|c:\\users\\adhil\\source\\repos\\accountsapi\\models\\dao\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|solutionrelative:models\\dao\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|c:\\users\\adhil\\source\\repos\\accountsapi\\models\\dao\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|solutionrelative:models\\dao\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|c:\\users\\adhil\\source\\repos\\accountsapi\\database\\accountsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|solutionrelative:database\\accountsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|c:\\users\\adhil\\source\\repos\\accountsapi\\models\\categoryrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|solutionrelative:models\\categoryrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|c:\\users\\adhil\\source\\repos\\accountsapi\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|solutionrelative:controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|c:\\users\\adhil\\source\\repos\\accountsapi\\models\\dto\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|solutionrelative:models\\dto\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|c:\\users\\adhil\\source\\repos\\accountsapi\\models\\dto\\carddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|solutionrelative:models\\dto\\carddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|c:\\users\\adhil\\source\\repos\\accountsapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|c:\\users\\adhil\\source\\repos\\accountsapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|c:\\users\\adhil\\source\\repos\\accountsapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{675159C2-340D-4402-A581-71D3C18DE829}|AccountsAPI.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EntryRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Models\\EntryRequestDTO.cs",
+              "RelativeDocumentMoniker": "Models\\EntryRequestDTO.cs",
+              "ToolTip": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Models\\EntryRequestDTO.cs",
+              "RelativeToolTip": "Models\\EntryRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T12:11:08.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EntryController.cs",
+              "DocumentMoniker": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Controllers\\EntryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EntryController.cs",
+              "ToolTip": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Controllers\\EntryController.cs",
+              "RelativeToolTip": "Controllers\\EntryController.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAAAFIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T12:10:00.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20251225120710_init_tables.cs",
+              "DocumentMoniker": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Migrations\\20251225120710_init_tables.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251225120710_init_tables.cs",
+              "ToolTip": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Migrations\\20251225120710_init_tables.cs",
+              "RelativeToolTip": "Migrations\\20251225120710_init_tables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T12:07:10.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Card.cs",
+              "DocumentMoniker": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Models\\DAO\\Card.cs",
+              "RelativeDocumentMoniker": "Models\\DAO\\Card.cs",
+              "ToolTip": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Models\\DAO\\Card.cs",
+              "RelativeToolTip": "Models\\DAO\\Card.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T05:14:20.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Models\\DAO\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\DAO\\Category.cs",
+              "ToolTip": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Models\\DAO\\Category.cs",
+              "RelativeToolTip": "Models\\DAO\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T05:11:24.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Entry.cs",
+              "DocumentMoniker": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Models\\DAO\\Entry.cs",
+              "RelativeDocumentMoniker": "Models\\DAO\\Entry.cs",
+              "ToolTip": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Models\\DAO\\Entry.cs",
+              "RelativeToolTip": "Models\\DAO\\Entry.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T05:07:48.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CardController.cs",
+              "DocumentMoniker": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Controllers\\CardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CardController.cs",
+              "ToolTip": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Controllers\\CardController.cs",
+              "RelativeToolTip": "Controllers\\CardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T11:59:15.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EntryDTO.cs",
+              "DocumentMoniker": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Models\\DTO\\EntryDTO.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\\EntryDTO.cs",
+              "ToolTip": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Models\\DTO\\EntryDTO.cs",
+              "RelativeToolTip": "Models\\DTO\\EntryDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T11:27:26.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CardRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Models\\CardRequestDTO.cs",
+              "RelativeDocumentMoniker": "Models\\CardRequestDTO.cs",
+              "ToolTip": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Models\\CardRequestDTO.cs",
+              "RelativeToolTip": "Models\\CardRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T12:00:33.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAmwFUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T06:11:18.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CategoryDTO.cs",
+              "DocumentMoniker": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Models\\DTO\\CategoryDTO.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\\CategoryDTO.cs",
+              "ToolTip": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Models\\DTO\\CategoryDTO.cs",
+              "RelativeToolTip": "Models\\DTO\\CategoryDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T11:27:15.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20251225120643_fix_FK.cs",
+              "DocumentMoniker": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Migrations\\20251225120643_fix_FK.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251225120643_fix_FK.cs",
+              "ToolTip": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Migrations\\20251225120643_fix_FK.cs",
+              "RelativeToolTip": "Migrations\\20251225120643_fix_FK.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T12:06:43.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AccountsDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Database\\AccountsDBContext.cs",
+              "RelativeDocumentMoniker": "Database\\AccountsDBContext.cs",
+              "ToolTip": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Database\\AccountsDBContext.cs",
+              "RelativeToolTip": "Database\\AccountsDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T07:01:57.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CardDTO.cs",
+              "DocumentMoniker": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Models\\DTO\\CardDTO.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\\CardDTO.cs",
+              "ToolTip": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Models\\DTO\\CardDTO.cs",
+              "RelativeToolTip": "Models\\DTO\\CardDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T11:27:22.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CategoryRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Models\\CategoryRequestDTO.cs",
+              "RelativeDocumentMoniker": "Models\\CategoryRequestDTO.cs",
+              "ToolTip": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Models\\CategoryRequestDTO.cs",
+              "RelativeToolTip": "Models\\CategoryRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T11:45:19.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-25T04:59:12.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T04:59:15.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\adhil\\source\\repos\\AccountsAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-25T04:59:22.539Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
